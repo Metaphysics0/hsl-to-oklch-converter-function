@@ -1,0 +1,19 @@
+{
+  "name": "colorjs",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "examples": "bun examples.ts",
+    "dev": "bun --hot examples.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "colorjs.io": "^0.5.2"
+  }
+}
